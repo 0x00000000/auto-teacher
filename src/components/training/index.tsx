@@ -111,8 +111,12 @@ class Training extends React.Component<Props, State> {
                         <button
                             onClick={() => this.finishTraining()}
                         >{Boolean(this.state.readyToFinish) ? "Click one more time to finish" : "Finish training"}</button>
-                        <h4>Score:&nbsp;{this.state.sessionScore}</h4>
-                        <h4>Total&nbsp;score:&nbsp;{this.state.totalScore} (level:&nbsp;{this.state.totalLevel})</h4>
+                        <h4>
+                            Score:&nbsp;{this.state.sessionScore}
+                            &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                            Total&nbsp;score:&nbsp;{this.state.totalScore}
+                            &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+                            Level:&nbsp;{this.state.totalLevel}</h4>
                         <hr/>
                         <Task
                             taskType={this.state.tasksType}

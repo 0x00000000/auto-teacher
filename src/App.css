@@ -1,3 +1,7 @@
+h2 {
+  margin: 10px 0;
+}
+
 .AutoTeacher {
   text-align: center;
   background-color: #282c34;
@@ -98,31 +102,19 @@
   cursor: pointer;
 }
 
+.task-container {
+  --task-image-size: clamp(48px, min(15vh, 15vw), 130px);
+  --task-image-margin: clamp(2px, 0.5vmin, 5px);
+}
+
 img.task-image {
-  width: 130px;
-  margin: 5px;
+  width: var(--task-image-size);
+  height: var(--task-image-size);
+  margin: var(--task-image-margin);
+  object-fit: contain;
+  vertical-align: middle;
 }
 
 .task-image-answer-box {
-  height: 130px;
-}
-
-@media (max-width: 1200px) {
-  img.task-image {
-    width: 90px;
-  }
-  .task-image-answer-box {
-    height: 90px;
-  }
-
-}
-
-@media (max-width: 900px) {
-  img.task-image {
-    width: 70px;
-    margin: 2px;
-  }
-  .task-image-answer-box {
-    height: 70px;
-  }
+  height: calc(var(--task-image-size) + 2 * var(--task-image-margin));
 }

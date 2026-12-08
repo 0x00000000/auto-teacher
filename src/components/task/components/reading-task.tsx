@@ -7,18 +7,18 @@ class ReadingTaskCompenent extends BaseTaskCompenent {
     render() {
         return (
             <div className="task-container">
-                <p className="task-image-answer">
+                <div className="task-image-answer">
                     {this.state.exercisePartsList.map((part, key) => (
-                        <span key={key}>
+                        <div key={key}>
                             <h2>{part}</h2>
                             <div className="task-image-answer-box">
                                 {Boolean(this.state.answersList[key]) && (
                                     <span><img src={this.state.answersList[key]} className="task-image" /></span>
                                 )}
                             </div>
-                        </span>
+                        </div>
                     ))}
-                </p>
+                </div>
                 <AnswerCasesImagesField
                     casesList={this.state.answerCasesList}
                     onAddAnswer={(answer: string) => this.onAddAnswer(answer)}
