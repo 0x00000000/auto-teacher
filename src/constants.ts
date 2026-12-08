@@ -1,4 +1,4 @@
-const BASE_URL = '/';
+const BASE_URL = (process.env.PUBLIC_URL || '') + '/';
 
 const STORAGE = {
     SETTINGS: 'STORAGE_SETTINGS',
